@@ -1,0 +1,27 @@
+From: "PayPal Support" <security-alert@paypa1-verify.com>
+Reply-To: helpdesk8842@gmail.com
+To: you@example.com
+Subject: Urgent: Your account has been limited
+Date: Thu, 10 Dec 2026 09:12:00 -0600
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY"
+
+--BOUNDARY
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We noticed unusual activity on your account. Please verify your identity within 24 hours:
+http://paypa1-verify.com/login?id=88231
+
+Or use this link: https://bit.ly/3xFakeLink
+
+PayPal Security Team
+
+--BOUNDARY
+Content-Type: application/pdf; name="Invoice_2026.pdf"
+Content-Disposition: attachment; filename="Invoice_2026.pdf"
+Content-Transfer-Encoding: base64
+
+SGVsbG8gdGhpcyBpcyBhIGZha2UgYXR0YWNobWVudA==
+--BOUNDARY--
